@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "minAppVersionCode": 9,
-  "assetVersion": 2026121701,
+  "assetVersion": 2026121702,
   "assets": [
     {
       "key": "bush_0",
       "path": "sprites/bush_0.png",
-      "sha256": "af1d207df2f1fceec77eb6b720d2c26910e4c14d84528e062b8d7c1b3f70fe87",
-      "bytes": 146
+      "sha256": "5017c1edad378e2b6af3ed105f754acc43e8e6f95f97aaeaa6521aabe6802b60",
+      "bytes": 152
     },
     {
       "key": "tree_0_0",
