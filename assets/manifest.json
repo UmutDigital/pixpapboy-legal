@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "minAppVersionCode": 9,
+  "assetVersion": 2026121701,
+  "assets": [
+    {
+      "key": "bush_0",
+      "path": "sprites/bush_0.png",
+      "sha256": "af1d207df2f1fceec77eb6b720d2c26910e4c14d84528e062b8d7c1b3f70fe87",
+      "bytes": 146
+    },
+    {
+      "key": "tree_0_0",
+      "path": "sprites/tree_0_0.png",
+      "sha256": "f172a27a1529e618bfad73f97b536172bf847e3add359cfd1f1a25d78b737a05",
+      "bytes": 240
+    },
+    {
+      "key": "house_0_0_true_false",
+      "path": "sprites/house_0_0_true_false.png",
+      "sha256": "71f2d39adc726723b6008a4356239e6e88f02ebe6af7152d58210ad8c980a972",
+      "bytes": 530
+    }
+  ]
+}
